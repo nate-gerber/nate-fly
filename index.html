@@ -1,21 +1,53 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nate G</title>
-    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Nate Gerber: musician, satirist, writer, and community organizer.">
+    <title>Nate Gerber</title>
+    <link rel="icon" href="assets/nate-g-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="/" aria-label="Nate G home">
-        <img class="brand-logo" src="assets/logo.svg" alt="Nate G" />
+      <a class="wordmark" href="index.html" aria-label="Nate Gerber home">
+        <img src="assets/nate-g-logo.svg" alt="Nate G">
       </a>
+      <!-- EDIT: page names and links if you rename or add a page -->
+      <nav aria-label="Main navigation">
+        <a aria-current="page" href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="inquiries.html">Inquiries</a>
+      </nav>
     </header>
 
-    <main>
-      <h1>Nate G</h1>
+    <main id="main">
+      <section class="intro" aria-labelledby="page-title">
+        <!-- EDIT: your one-line description and name -->
+        <p class="eyebrow">Musician · Satirist · Writer · Community organizer</p>
+        <h1 id="page-title">Nate Gerber</h1>
+        <p class="lede">Incoming NYU Steinhardt Music Business student, class of 2031.</p>
+      </section>
+
+      <section class="content-section" aria-labelledby="about-title">
+        <h2 id="about-title">A little about me</h2>
+        <!-- EDIT: your 2–3 sentence bio here -->
+        <p class="body-copy">I make things with music, words, and people—and occasionally make fun of the things we take too seriously. I’m interested in the places where culture, community, and a good idea meet. This is a short introduction; the longer version is still in progress.</p>
+      </section>
+
+      <section class="content-section" aria-labelledby="explore-title">
+        <h2 id="explore-title">Take a look around</h2>
+        <!-- EDIT: update these links if you rename or add a page -->
+        <ul class="page-links">
+          <li><a href="work.html">Work <span aria-hidden="true">→</span></a><span>Projects, writing, events, and music</span></li>
+          <li><a href="inquiries.html">Inquiries <span aria-hidden="true">→</span></a><span>Things I’m open to and how to reach me</span></li>
+        </ul>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <p><a href="inquiries.html">Get in touch <span aria-hidden="true">→</span></a></p>
+    </footer>
   </body>
 </html>

@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960" role="img" aria-labelledby="title description">
   <title id="title">Nate G logo</title>
-  <desc id="description">A red badge with the words Nate G.</desc>
+  <desc id="description">The Nate G badge logo.</desc>
+  <rect width="960" height="960" fill="#151720"/>
   <path d="M210 90
            C210 150 180 220 90 220
            L90 740
@@ -11,14 +12,13 @@
            C780 220 750 150 750 90
            Z"
         fill="#ba4b38"/>
-  <text x="480" y="535"
-        fill="#b91f18"
+  <text x="480" y="515"
+        fill="#c82b20"
         stroke="#6f1712"
         stroke-width="7"
         font-family="'Courier New', Courier, monospace"
         font-size="240"
         letter-spacing="-18"
         text-anchor="middle"
-        dominant-baseline="middle"
-        transform="scale(.99 1)">Nate G</text>
+        dominant-baseline="middle">Nate G</text>
 </svg>
