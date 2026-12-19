@@ -6,12 +6,12 @@
   --accent: #000000;
   --rule: #d3cfc5;
   --content-width: 60rem;
-  font-family: "Carlito", Carlito, monospace;
+  font-family: "Carlito", Carlito;
 }
 
 * {
   box-sizing: border-box;
-  font-family: "Carlito", Carlito, monospace;
+  font-family: "Carlito", Carlito;
 }
 
 html {
