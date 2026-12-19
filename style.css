@@ -5,7 +5,7 @@
   --muted: #000000;
   --accent: #000000;
   --rule: #d3cfc5;
-  --content-width: 60rem;
+  --content-width: 45rem;
   font-family: "Carlito", Carlito;
 }
 
@@ -127,7 +127,7 @@ h1 {
   margin-bottom: 0.5rem;
   font-size: clamp(2.6rem, 11vw, 4.3rem);
   font-weight: 620;
-  letter-spacing: .2em;
+  letter-spacing: -.065em;
   line-height: 1.05;
 }
 
