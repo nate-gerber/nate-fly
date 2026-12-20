@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
-  --background: #F5EFE4;
-  --foreground: #4A3028;
+  --background: #FFF;
+  --foreground: #000000;
   --muted: #000000;
   --accent: #000000;
   --rule: #d3cfc5;
@@ -11,7 +11,7 @@
 
 * {
   box-sizing: border-box;
-  font-family: "Carlito", Carlito;
+  font-family: "Times New Roman", Times New Roman;
 }
 
 html {
@@ -106,7 +106,7 @@ main {
 }
 
 .intro {
-  padding: 4.5rem 0 3rem;
+  padding: 3rem 0 3rem;
 }
 
 .eyebrow {
