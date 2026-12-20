@@ -131,6 +131,8 @@ h1 {
   line-height: 1.05;
 }
 
+.name {text-align: center;}
+
 .lede {
   max-width: 36rem;
   margin: 1rem 0 0;
