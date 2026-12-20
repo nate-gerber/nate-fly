@@ -5,7 +5,7 @@
   --muted: #000000;
   --accent: #000000;
   --rule: #d3cfc5;
-  --content-width: 70rem;
+  --content-width: 50rem;
   font-family: "Times New Roman", Times New Roman;
 }
 
@@ -19,7 +19,7 @@ html {
 }
 
 body {
-  width: min(100% - 2.5rem, var(--content-width));
+  width: min(100% - 2rem, var(--content-width));
   min-height: 100vh;
   margin: 0 auto;
   display: flex;
