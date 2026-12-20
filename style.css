@@ -5,7 +5,7 @@
   --muted: #000000;
   --accent: #000000;
   --rule: #d3cfc5;
-  --content-width: 50rem;
+  --content-width: 70rem;
   font-family: "Times New Roman", Times New Roman;
 }
 
@@ -27,7 +27,7 @@ body {
   color: var(--foreground);
   background: var(--background);
   font-size: 1rem;
-  line-height: 1.65;
+  line-height: 1.5;
 }
 
 a {
@@ -64,7 +64,7 @@ a:focus-visible {
   flex-direction: column;
   align-items: flex-start;
   gap: 0.85rem;
-  padding: 1.5rem 0 1.1rem;
+  padding: 1rem 0 1rem;
   border-bottom: 1px solid var(--rule);
 }
 
