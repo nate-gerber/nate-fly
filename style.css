@@ -137,13 +137,13 @@ h1 {
   max-width: 600px; 
   margin: 0 auto;    
   text-align: left; 
-  font-size: clamp(1.05rem, 85%, 1.25rem);
+  font-size: clamp(1.05rem, 8vw, 1.25rem);
        }
 .name2 {text-align:  width: fit-content;
   max-width: 600px; 
   margin: 0 auto;    
   text-align: right; 
-  font-size: clamp(1.05rem, 85%, 1.25rem);
+  font-size: clamp(1.05rem, 8vw, 1.25rem);
        }
 
 .lede {
