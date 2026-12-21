@@ -133,6 +133,16 @@ h1 {
 }
 
 .name {text-align: center;}
+.name1 {text-align:  width: fit-content;
+  max-width: 600px; 
+  margin: 0 auto;    
+  text-align: left; 
+       }
+.name2 {text-align:  width: fit-content;
+  max-width: 600px; 
+  margin: 0 auto;    
+  text-align: right; 
+       }
 
 .lede {
   text-align: center;
