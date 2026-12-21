@@ -135,17 +135,19 @@ h1 {
 .name {text-align: center;}
 .name1 {text-align:  width: fit-content;
   max-width: 600px; 
-  margin: 0 auto;    
+  margin: 0.5rem;    
   text-align: left; 
   font-size: clamp(1.05rem, 8vw, 1.25rem);
        }
 .name2 {text-align: width: fit-content;
   max-width: 600px; 
-  margin: 0 auto;    
+  margin: 0.5rem;    
   text-align: right; 
   font-size: clamp(1.05rem, 8vw, 1.25rem);
        }
-.name3 {text-align: right; 
+.name3 {line-height: 200%
+        margin: 0.5rem;
+        text-align: right; 
        }
          
         
