@@ -133,19 +133,19 @@ h1 {
 }
 
 .name {text-align: center;}
-.name1 {text-align:  width: fit-content;
+.name1 {width: fit-content;
   max-width: 600px; 
   margin: 0 auto;    
   text-align: left; 
-  font-size: clamp(1.05rem, 10vw, 1.25rem);
+  font-size: clamp(2.08rem, 11vw, 3.44rem);
        }
-.name2 {text-align: width: fit-content;
+.name2 {width: fit-content;
   max-width: 600px; 
   margin: 0 auto;    
   text-align: right; 
-  font-size: clamp(1.05rem, 10vw, 1.25rem);
+  font-size: clamp(2.08rem, 11vw, 3.44rem);
        }
-.name3 {margin-top: 60px;
+.name3 {margin-top: 100px;
         margin: 0 auto;
         max-width: 600px;
         text-align: right; 
