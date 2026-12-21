@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  --background: #FFF;
+  --background: #FAF9F6;
   --foreground: #000000;
   --muted: #000000;
   --accent: #000000;
@@ -107,6 +107,7 @@ main {
 
 .intro {
   padding: 1.6rem 0 1.6rem;
+  font-size: 1.5rem;
 }
 
 .eyebrow {
@@ -255,11 +256,11 @@ h3 {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 1.6rem 0 1.6rem;
+    padding: 1.2rem 0 1.2rem;
   }
 
   .intro {
-    padding-top: 6rem;
+    padding-top: 4rem;
     padding-bottom: 4rem;
   }
 
